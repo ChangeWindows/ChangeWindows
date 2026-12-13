@@ -16,7 +16,7 @@
     "patreon/patreon": "^1.0",
     "spatie/laravel-permission": "^8.3",
     "spatie/laravel-searchable": "^1.13",
-    "spatie/laravel-sluggable": "^4.0",
+    "spatie/laravel-sluggable": "^6.0",
     "staudenmeir/eloquent-has-many-deep": "^1.20",
     "tightenco/ziggy": "^2.0"
   },
